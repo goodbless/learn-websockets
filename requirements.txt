@@ -1,0 +1,7 @@
+# WebSocket 学习项目依赖
+websockets==15.0.1
+
+# 可选依赖（用于后续学习）
+# pytest>=7.0.0          # 测试框架
+# pytest-asyncio>=0.21.0 # 异步测试支持
+# aiofiles>=23.0.0       # 异步文件操作（用于后续功能）
